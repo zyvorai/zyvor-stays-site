@@ -1,3 +1,5 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Stays: Thoughtful places. Extraordinary days.">
+
 # Zyvor Stays
 
 [Client overview (PDF)](docs/Zyvor-Stays-Client-Overview.pdf)
