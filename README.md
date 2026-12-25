@@ -10,10 +10,6 @@ Public marketing site for Zyvor Stays. **Fictional data only.** Guests **pay at 
 
 ![Zyvor Stays](docs/assets/readme-hero.jpg)
 
-## Trial and pricing
-
-30-day trial key, then a licence key (same model as the Zyvor Mac apps; soft enforcement, up to 3 nodes are free for your own internal operations, production included, under the Zyvor Stays Free Use Addendum; other production use beyond 3 nodes (see the [Free Use Addendum](FREE-USE-ADDENDUM.md)) needs a commercial license). List prices: single property ₹1,499 per month (about US$15 excl. tax outside India) or ₹14,990 per year (about US$151); Portfolio ₹999 per property per month (about US$10) or ₹9,990 per year (about US$101), minimum 5 properties. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: sales@zyvor.dev. Monthly plans are invoiced until Razorpay Subscriptions open. [Buy](https://zyvor.dev/buy#zyvor-stays). Zyvor Stays is self-hosted server software (Docker, PostgreSQL): it has no Mac or Windows download. Request a trial key at sales@zyvor.dev.
-
 ## Live demo
 
 [https://175-110-122-71.sslip.io:18443](https://175-110-122-71.sslip.io:18443)
@@ -34,8 +30,14 @@ sales@zyvor.dev · security@zyvor.dev
 
 © 2026 Zyvor AI Labs
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Stays Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+A 30-day trial key is available from sales@zyvor.dev.
