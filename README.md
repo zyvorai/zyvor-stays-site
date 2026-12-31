@@ -12,11 +12,7 @@ Public marketing site for Zyvor Stays. **Fictional data only.** Guests **pay at 
 
 ## Live demo
 
-[https://175-110-122-71.sslip.io:18443](https://175-110-122-71.sslip.io:18443)
-
-**Not answering when checked on 2026-12-25** (connection failed).
-
-Use the URL with **`:18443`** (plain `https://…sslip.io` is a different site). Self-signed lab TLS — your browser will warn once; choose Advanced → proceed.
+The hosted demo is offline at the moment. For a walkthrough, write to sales@zyvor.dev.
 
 ## Honest limits
 
